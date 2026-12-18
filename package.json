@@ -1,0 +1,30 @@
+{
+  "name": "@scinorandex/scinimist",
+  "version": "0.0.1",
+  "description": "A minimal command argument manager",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "vitest run",
+    "tc": "tsc --noEmit",
+    "build": "tsc --project tsconfig.build.json",
+    "example": "tsx examples/example.ts"
+  },
+  "keywords": [
+    "command-line",
+    "argument-parser",
+    "cli-manager",
+    "argparse",
+    "minimist",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
